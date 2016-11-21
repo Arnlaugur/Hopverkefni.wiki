@@ -1,0 +1,1 @@
+21.11: Bjarki bjó til gagnagrunn og setti upp forminn eftir að notandi loggar inn, Arnlaugur gerði byrjunar formið, setti inn einfalda lykilorða dulkóðun og gerði tenginguna við gagnagrunn.  
