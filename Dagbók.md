@@ -1,7 +1,5 @@
 **21.11:** 
-
 Bjarki bjó til gagnagrunn og setti upp forminn eftir að notandi loggar inn, Arnlaugur gerði byrjunar formið, setti inn einfalda lykilorða dulkóðun og gerði tenginguna við gagnagrunn.  
 
-**22.11:** 
-
+**22.11:**  
 Við héldum áfram að vinna í C# kóðann, fengum nokkra takka til að virka og náðum að fela password-ið, þannig þegar notandi skrifar inn password-ið sitt þá kemur: *****. Við uppfærðum líka sql-ið, bættum við 'Frí' í Table 'starfsmenn' og breytum password-ið fyrir yfirmenn.
