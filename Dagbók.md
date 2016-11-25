@@ -6,3 +6,6 @@ Við héldum áfram að vinna í C# kóðann, fengum nokkra takka til að virka 
 
 **24.11:**  
 Við kláruðum "ráða starfsmenn" formið og "sýna alla/starfsmenn/yfirmenn" formið. Við náðum líka að klára "Reka starfsmenn" formið, þannig við getum ráðið og rekið starfsmenn eins og við viljum. Við löguðum nokkra hluti hér og þar og erum að vinna að klára restina.
+
+**25.11**
+Við lendum í vandamálum með gagnagrunninn í smá tíma en Arnlaugur náði að laga það. Bjarki lendi í vandamálum í byrjun tíma þegar tölvan hans var ekki að virka en það reddaðist. Við annars bættum við KennariA og KennariB við gagnagrunninn.
