@@ -9,3 +9,6 @@ Við kláruðum "ráða starfsmenn" formið og "sýna alla/starfsmenn/yfirmenn" 
 
 **25.11**  
 Við lendum í vandamálum með gagnagrunninn í smá tíma en Arnlaugur náði að laga það. Bjarki lendi í vandamálum í byrjun tíma þegar tölvan hans var ekki að virka en það reddaðist. Við annars bættum við KennariA og KennariB við gagnagrunninn.
+
+**28.11**  
+Kláruðum að gera mættingakerfið og vantar að strauja villur. Gerðum líka motd(Message of the day), fengum það til að virka með því að gera aðra töflu í sql-ið okkar sem heitir motd. Annars voru bara litlar breytingar hér og þar. 
