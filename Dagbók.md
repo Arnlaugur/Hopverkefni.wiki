@@ -12,3 +12,6 @@ Við lendum í vandamálum með gagnagrunninn í smá tíma en Arnlaugur náði 
 
 **28.11**  
 Kláruðum að gera mættingakerfið og vantar að strauja villur. Gerðum líka motd(Message of the day), fengum það til að virka með því að gera aðra töflu í sql-ið okkar sem heitir motd. Annars voru bara litlar breytingar hér og þar. 
+
+**29.11**  
+Kláruðum að gera mættingakerfið hjá 'LoginYfirmaður' og byrjuðum á skilaboðskerfið. Ætlum að klára skilaboðin í næsta tíma og svo klára að commenta kóðann okkar.
