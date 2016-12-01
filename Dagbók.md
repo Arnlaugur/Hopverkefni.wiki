@@ -16,5 +16,5 @@ Kláruðum að gera mættingakerfið og vantar að strauja villur. Gerðum líka
 **29.11**  
 Kláruðum að gera mættingakerfið hjá 'LoginYfirmaður' og byrjuðum á skilaboðskerfið. Ætlum að klára skilaboðin í næsta tíma og svo klára að commenta kóðann okkar.
 
-**1.12 **  
+**1.12**  
 Við gerðum skilaboða kerfið, comment-uðum kóðann, löguðum nokkrar villur og gerðum kóðann aðeins snyrtilegri. Erum eiginlega búnir með verkefni en ætlum kannski að bæta nokkra hluti í kóðann.
